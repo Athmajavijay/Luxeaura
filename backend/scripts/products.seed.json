@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Essential Oversized Cotton Tee",
+    "description": "A premium heavyweight cotton t-shirt with a relaxed fit. Pre-shrunk and garment-dyed for a vintage feel that lasts.",
+    "price": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=1000&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?q=80&w=1000&auto=format&fit=crop"
+    ],
+    "category": "apparel",
+    "countInStock": 45,
+    "rating": 4.6,
+    "numReviews": 82
+  },
+  {
+    "name": "Raw Denim Slim-Fit Jeans",
+    "description": "Crafted from 14oz Japanese selvedge denim. These jeans feature a classic five-pocket design and will develop a unique patina over time.",
+    "price": 125,
+    "images": [
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?q=80&w=1000&auto=format&fit=crop"
+    ],
+    "category": "bottoms",
+    "countInStock": 12,
+    "rating": 4.9,
+    "numReviews": 34
+  },
+  {
+    "name": "Recycled Wool Overcoat",
+    "description": "A sophisticated long coat made from a sustainable wool blend. Perfect for layering over sweaters or suits in colder months.",
+    "price": 210,
+    "images": [
+      "https://images.unsplash.com/photo-1539533377285-3412704e5a44?q=80&w=1000&auto=format&fit=crop"
+    ],
+    "category": "outerwear",
+    "countInStock": 7,
+    "rating": 4.7,
+    "numReviews": 15
+  },
+  {
+    "name": "Classic White Sneakers",
+    "description": "Minimalist low-top sneakers made with Italian leather and a durable rubber cupsole. Versatile enough for any outfit.",
+    "price": 150,
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=1000&auto=format&fit=crop"
+    ],
+    "category": "footwear",
+    "countInStock": 20,
+    "rating": 4.8,
+    "numReviews": 112
+  },
+  {
+    "name": "Ribbed Cashmere Beanie",
+    "description": "Ultra-soft 100% cashmere beanie. Provides exceptional warmth without the itchiness of standard wool.",
+    "price": 55,
+    "images": [
+      "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?q=80&w=1000&auto=format&fit=crop"
+    ],
+    "category": "accessories",
+    "countInStock": 60,
+    "rating": 4.5,
+    "numReviews": 28
+  }
+]

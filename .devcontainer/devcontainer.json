@@ -1,0 +1,14 @@
+{
+  "name": "Online Shopping platform",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "forwardPorts": [5173, 5000],
+  "postCreateCommand": "npm -v && node -v",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  }
+}
